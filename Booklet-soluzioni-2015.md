@@ -1,8 +1,8 @@
 # Booklet soluzioni 2015
 
-## Deadlines
+## Scadenze e date importanti
 
-## Cosa fare:
+## Come contribuire a scrivere le soluzioni
 
 ### Passo 1. Forkare il repo
 //TODO

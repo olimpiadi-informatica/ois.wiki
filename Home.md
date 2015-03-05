@@ -1,1 +1,1 @@
-Welcome to the ois wiki!
+Benvenuti nelle wiki del repo Olimpiadi di Informatica a Squadre.

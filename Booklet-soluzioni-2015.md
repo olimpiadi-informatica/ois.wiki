@@ -8,7 +8,7 @@ Questa è la parte "difficile", non si può decidere facilmente se una certa spi
 
 La consuetudine che si segue quando si prepara un booklet è quella di (se opportuno) andare per gradi di difficoltà, partendo quindi da una soluzione più semplice e arrivando per raffinamenti successivi fino alla soluzione ottima. Ciò è anche consistente con l'esistenza dei subtask, ad esempio si potrebbe dire "con l'algoritmo che abbiamo appena trovato riusciamo a risolvere in tempo ragionevole i primi 3 subtask".
 
-Un altra consuetudine che abbiamo seguito fin ora è quella di fornire uno o più (se ad esempio ci sono due approcci fondamentalmente diversi alla risoluzione del problema) codici funzionanti. Questo punto diciamo che più che una consuetudine è oramai un requisito :smile:. Il linguaggio consigliato per scrivere il codice sorgente "modello" presente nel booklet è il C++11 (se necessario si veda la sezione [*Non conosco il C++11, cosa posso fare?*](#non-conosco-il-c11-cosa-posso-fare)).
+Un'altra consuetudine che abbiamo seguito fin ora è quella di fornire uno o più (se ad esempio ci sono due approcci fondamentalmente diversi alla risoluzione del problema) codici funzionanti. Questo punto diciamo che più che una consuetudine è oramai un requisito :smile:. Il linguaggio consigliato per scrivere il codice sorgente "modello" presente nel booklet è il C++11 (se necessario si veda la sezione [*Non conosco il C++11, cosa posso fare?*](#non-conosco-il-c11-cosa-posso-fare)).
 
 #### Esempi dagli anni passati
 

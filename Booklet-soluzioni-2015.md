@@ -2,6 +2,9 @@
 
 ### Scadenze e date importanti
 
+* 9 marzo: inizio lavori.
+* 12 aprile: prima bozza di soluzione *per tutti i problemi*.
+
 ### Come scrivere le soluzioni
 
 Questa è la parte "difficile", non si può decidere facilmente se una certa spiegazione di una soluzione può andar bene per essere inserita in un booklet, la bellezza di una spiegazione è soggettiva. Una cosa importante è che ci sia chiarezza nei vari passaggi: punti bonus per illustrazioni e figure in generale.

@@ -4,9 +4,28 @@
 
 ### Come scrivere le soluzioni
 
+Questa è la parte "difficile", non si può decidere facilmente se una certa spiegazione di una soluzione può andar bene per essere inserita in un booklet, la bellezza di una spiegazione è soggettiva. Una cosa importante è che ci sia chiarezza nei vari passaggi: punti bonus per illustrazioni e figure in generale.
+
+La consuetudine che si segue quando si prepara un booklet è quella di (se opportuno) andare per gradi di difficoltà, partendo quindi da una soluzione più semplice e arrivando per raffinamenti successivi fino alla soluzione ottima. Ciò è anche consistente con l'esistenza dei subtask, ad esempio si potrebbe dire "con l'algoritmo che abbiamo appena trovato riusciamo a risolvere in tempo ragionevole i primi 3 subtask".
+
+Un altra consuetudine che abbiamo seguito fin ora è quella di fornire uno o più (se ad esempio ci sono due approcci fondamentalmente diversi alla risoluzione del problema) codici funzionanti. Questo punto diciamo che più che una consuetudine è oramai un requisito :smile:. Il linguaggio consigliato per scrivere il codice sorgente "modello" presente nel booklet è il C++11 (se necessario si veda la sezione [*Non conosco il C++11, cosa posso fare?*](#non-conosco-il-c11-cosa-posso-fare)).
+
 #### Esempi dagli anni passati
 
+* [Gara online pre OII 2014](https://docs.google.com/file/d/0B8LJqB-JZyRfSTBtZzYxY1FBQjg/view).
+* [OII 2014 (sessione di pratica)](https://drive.google.com/file/d/0Bz82dCddeD8idjd4RFk4T3lVRmc/view).
+* [OII 2014](https://docs.google.com/file/d/0Bz82dCddeD8ieVZyUU9VMVI5bjA/view).
+* [Una selezione locale, svolta a Cesena, per andare alle regionali ACM-ICPC](https://drive.google.com/file/d/0B8LJqB-JZyRfdC1PUVpJQ3g5bjQ/view).
+* [IOI 2005](http://www.scribd.com/doc/247150844/Booklet-IOI-2005) (inglese).
+* [IOI 2008](http://www.ioinformatics.org/locations/ioi08/contest/IOI2008Booklet1.0.pdf) (inglese).
+
+Per chi capisce l'inglese, altre "ispirazioni" si possono trovare negli editorial pubblicati su Codeforces (ad esempio [questo](http://codeforces.com/blog/entry/1431)).
+
 #### Linee guida
+
+* Non si richiede uno stile di scrittura particolarmente aulico, ma è bene che sia un po' distaccato.
+* Preferire quando possibile la forma impersonale ("è possibile, è facile, è immadiato"); tuttavia, va anche bene la prima persona qualora non se ne abusi.
+* Evitare di usare troppo la retorica e la ricerca del dialogo con chi legge.
 
 ### Preliminari
 

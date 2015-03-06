@@ -38,6 +38,8 @@ Questo è uno screen di quello che vedo io quando clono il template:
 La prima cosa da fare è eliminare il file `testo.tex`. Potete farlo dalla freccina rossa che compare quando selezionate il file:
 ![SL2](http://s30.postimg.org/vsm2luu6p/SL2.png)
 
+A questo punto scaricate da github il file `italian.tex` del problema su cui state lavorando e caricatelo su SL. Rinominatelo infine in `testo.tex`.
+
 #### Passo 3. Scrivere la soluzione
 Aprite `soluzione.tex` e scrivete lì la soluzione. Mentre scriverete la soluzione probabilmente vi verranno in mente dei dubbi, oppure vi mancheranno le figure, oppure vorrete includere il codice formattato ma non saprete come fare. Leggete la prossima sezione e dovreste trovare delle risposte.
 

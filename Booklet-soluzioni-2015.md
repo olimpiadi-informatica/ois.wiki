@@ -8,7 +8,12 @@ Questa è la parte "difficile", non si può decidere facilmente se una certa spi
 
 La consuetudine che si segue quando si prepara un booklet è quella di (se opportuno) andare per gradi di difficoltà, partendo quindi da una soluzione più semplice e arrivando per raffinamenti successivi fino alla soluzione ottima. Ciò è anche consistente con l'esistenza dei subtask, ad esempio si potrebbe dire "con l'algoritmo che abbiamo appena trovato riusciamo a risolvere in tempo ragionevole i primi 3 subtask".
 
-Un'altra consuetudine che abbiamo seguito fin ora è quella di fornire uno o più (se ad esempio ci sono due approcci fondamentalmente diversi alla risoluzione del problema) codici funzionanti. Questo punto diciamo che più che una consuetudine è oramai un requisito :smile:. Il linguaggio consigliato per scrivere il codice sorgente "modello" presente nel booklet è il C++11 (se necessario si veda la sezione [*Non conosco il C++11, cosa posso fare?*](#non-conosco-il-c11-cosa-posso-fare)).
+A spanne, crediamo che questa sia una buona metrica:
+* La soluzione più efficiente, va (ovviamente) spiegata nei dettagli, e va aggiunto anche il codice.
+* Le soluzioni più lente possono essere lasciate all'immaginazione del lettore (ad esempio una frase che dice "Alla luce di quanto osservato è possibile implementare un algoritmo quadratico, in grado di totalizzare la metà dei punto.", senza spiegare i dettagli).
+* In alcuni casi, tuttavia, le soluzioni più lente sono interessanti/istruttive, e quindi può valere la pena spendere del tempo per descriverle più nei dettagli. Ad esempio, date un'occhiata al problema Taglialegna delle ultime OII (trovate sotto il link al booklet che abbiamo prodotto per quell'occasione).
+
+Un'altra consuetudine che abbiamo seguito fin ora è quella di fornire uno o più (se ad esempio ci sono due approcci fondamentalmente diversi alla risoluzione del problema) codici funzionanti. Questo punto diciamo che più che una consuetudine è oramai un requisito :smile:. Il linguaggio ufficiale (e unico) che abbiamo deciso, per tanti motivi, di adottare per scrivere il codice sorgente "modello" presente nel booklet è il C++11 (se necessario si veda la sezione [*Non conosco il C++11, cosa posso fare?*](#non-conosco-il-c11-cosa-posso-fare)).
 
 #### Esempi dagli anni passati
 
@@ -83,7 +88,7 @@ Di nuovo, don't panic. Queste cose succedono e non dovete vergognarvene. Convien
 Come per le immagini, creare il codice colorato non è facilissimo. Gabriele ha scritto un beautyfier apposta per questo compito. Una volta che avete il codice definitivo della soluzione, aprite una issue apposta e Gabriele vi manda il codice da inserire in `soluzione.tex` per avere il codice colorato giusto.
 
 #### Non conosco il C++11, cosa posso fare?
-Se conosci il C++, il problema quasi non si pone. Scrivi il codice in C++ e ci mettiamo un attimo a renderlo più "C++unidicioso".
+Se conosci il C++, il problema quasi non si pone. Scrivi il codice in C++ e ci mettiamo un attimo a renderlo più "C++undicioso".
 
 Se non conosci il C++ ma solo C o Pascal, la faccenda si complica. Probabilmente la cosa migliore è aspettare fino all'ultimo a scrivere il codice (te lo scriviamo noi).
 

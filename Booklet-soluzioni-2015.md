@@ -44,7 +44,7 @@ Chi non è ancora iscritto a github (questo sito), deve farlo per poter lavorare
 Iscrivetevi a ShareLatex (è gratis ovviamente). Potete farlo da [qui](https://www.sharelatex.com/register).
 Una volta iscritti loggatevi e passate al passo 1.
 
-*Nota*: Se siete più esperti, potete invece usare un vostro compilatore LaTeX (ma comunque ShareLatex è gratis e funziona bene, quindi perchè no?).
+*Nota*: Se siete più esperti, potete invece usare un vostro compilatore LaTeX (ma comunque ShareLatex è gratis e funziona bene, quindi perché no?).
 
 ### Aprire il progetto
 

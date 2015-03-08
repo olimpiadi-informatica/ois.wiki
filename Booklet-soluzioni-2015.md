@@ -64,10 +64,10 @@ Questo è uno screen di quello che vedo io quando clono il template:
 Vi consigliamo di **rinominare il progetto**, che di default si chiama "problema_OIS". Potete farlo cliccando sulla matitina che compare quando portate il mouse sul nome del progetto.
 
 #### Passo 1b. Inviarci il link al vostro progetto SL
-Cliccate su "Condividi", e poi "Rendi pubblico"
+Cliccate su "Condividi", e poi "Rendi pubblico":
 ![SL3](http://i58.tinypic.com/29aurte.png)
 
-A questo punto, impostate che volete che chiunque abbia il link **possa solo leggere**, ma non modificare. Applicate e aprite una issue qui su github con il titolo "Link SL problema <qui il nome del problema>", in cui scrivete il link al progetto SL per quel problema. Ad esempio, il link per il progetto dell'immagine sopra era `https://www.sharelatex.com/project/54fa0caf590736ca3075240b` (lo trovate nella barra della URL).
+A questo punto, impostate che volete che chiunque abbia il link **possa solo leggere**, ma non modificare. Applicate e aprite una issue qui su github con il titolo "Link SL problema \<qui il nome del problema\>", in cui scrivete il link al progetto SL per quel problema. Ad esempio, il link per il progetto dell'immagine sopra era `https://www.sharelatex.com/project/54fa0caf590736ca3075240b` (lo trovate nella barra della URL).
 
 #### Passo 2. Aggiungere il testo vero al progetto
 La prima cosa da fare è eliminare il file `testo.tex`. Potete farlo dalla freccina rossa che compare quando selezionate il file:

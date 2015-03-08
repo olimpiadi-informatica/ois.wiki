@@ -32,7 +32,7 @@ Per chi capisce l'inglese, altre "ispirazioni" si possono trovare negli editoria
 #### Linee guida
 
 * Non si richiede uno stile di scrittura particolarmente aulico, ma è bene che sia un po' distaccato.
-* Preferire quando possibile la forma impersonale ("è possibile, è facile, è immadiato"); tuttavia, va anche bene la prima persona qualora non se ne abusi.
+* Preferire quando possibile la forma impersonale ("è possibile, è facile, è immediato"); tuttavia, va anche bene la prima persona plurale qualora non se ne abusi.
 * Evitare di usare troppo la retorica e la ricerca del dialogo con chi legge.
 
 ### Preliminari

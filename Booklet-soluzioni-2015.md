@@ -48,7 +48,7 @@ Una volta iscritti loggatevi e passate al passo 1.
 
 ### Aprire il progetto
 
-#### Passo 1. Aprite il template di progetto ShareLatex (SL)
+#### Passo 1a. Aprite il template di progetto ShareLatex (SL)
 Cliccate su questo [link](https://it.sharelatex.com/templates/54fa0c010de550c409f3ad12). Si dovrebbe aprire una pagina di SL in cui potete "clonare" il template.
 
 Questo è il contenuto della cartella del template:
@@ -60,6 +60,14 @@ Questo è il contenuto della cartella del template:
 
 Questo è uno screen di quello che vedo io quando clono il template:
 ![SL1](http://s16.postimg.org/h2d0qyeat/SL1.png)
+
+Vi consigliamo di **rinominare il progetto**, che di default si chiama "problema_OIS". Potete farlo cliccando sulla matitina che compare quando portate il mouse sul nome del progetto.
+
+#### Passo 1b. Inviarci il link al vostro progetto SL
+Cliccate su "Condividi", e poi "Rendi pubblico"
+![SL3](http://i58.tinypic.com/29aurte.png)
+
+A questo punto, impostate che volete che chiunque abbia il link **possa solo leggere**, ma non modificare. Applicate e aprite una issue qui su github con il titolo "Link SL problema <qui il nome del problema>", in cui scrivete il link al progetto SL per quel problema. Ad esempio, il link per il progetto dell'immagine sopra era `https://www.sharelatex.com/project/54fa0caf590736ca3075240b` (lo trovate nella barra della URL).
 
 #### Passo 2. Aggiungere il testo vero al progetto
 La prima cosa da fare è eliminare il file `testo.tex`. Potete farlo dalla freccina rossa che compare quando selezionate il file:

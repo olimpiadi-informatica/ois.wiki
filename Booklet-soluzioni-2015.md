@@ -67,6 +67,8 @@ La prima cosa da fare è eliminare il file `testo.tex`. Potete farlo dalla frecc
 
 A questo punto scaricate da github il file `italian.tex` del problema su cui state lavorando e caricatelo su SL. Rinominatelo infine in `testo.tex`.
 
+In alternativa (invece di cancellare, caricare un nuovo file, rinominarlo) è sufficiente modificare il `testo.tex` esistente *sostituendo* il suo contenuto con il contenuto dell'`italian.tex` desiderato.
+
 #### Passo 3. Scrivere la soluzione
 Aprite `soluzione.tex` e scrivete lì la soluzione. Mentre scriverete la soluzione probabilmente vi verranno in mente dei dubbi, oppure vi mancheranno le figure, oppure vorrete includere il codice formattato ma non saprete come fare. Leggete la prossima sezione e dovreste trovare delle risposte.
 

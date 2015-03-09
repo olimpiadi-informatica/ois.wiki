@@ -39,7 +39,7 @@ Per chi capisce l'inglese, altre "ispirazioni" si possono trovare negli editoria
 
 Il codice deve essere tenuto in una sezione a parte rispetto alla descrizione (si veda [*Come faccio a inserire una nuova sezione?*](#come-faccio-a-inserire-una-nuova-sezione)).
 
-Inoltre per uniformità e per rimanere coerenti con quanto fatto negli anni passati, è bene che:
+Inoltre, per uniformità e per rimanere coerenti con quanto fatto negli anni passati, è bene che:
 
 * Commenti e variabili siano in italiano.
 * Le parentesi graffe vengano aperte sulla stessa riga.

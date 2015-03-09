@@ -35,6 +35,16 @@ Per chi capisce l'inglese, altre "ispirazioni" si possono trovare negli editoria
 * Preferire quando possibile la forma impersonale ("è possibile, è facile, è immediato"); tuttavia, va anche bene la prima persona plurale qualora non se ne abusi.
 * Evitare di usare troppo la retorica e la ricerca del dialogo con chi legge.
 
+#### Stile del codice
+
+Per rimanere coerenti con quanto fatto negli anni passati, è bene avere:
+
+* Commenti e variabili in italiano
+* Graffe aperte sulla stessa riga
+* Non avere un blocco senza graffe che contiene un blocco con le graffe. Il contrario è consentito tuttavia.
+* Uno spazio dopo le keyword `if`, `for`, `while`, ...
+* Nessuno spazio prima delle parentesi dopo i nomi di funzione.
+
 ### Preliminari
 
 #### Passo 0a. Iscriversi a github e "watchare" il progetto

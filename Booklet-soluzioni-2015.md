@@ -48,9 +48,9 @@ Inoltre, per uniformità e per rimanere coerenti con quanto fatto negli anni pas
 * Non ci sia nessuno spazio prima delle parentesi dopo i nomi di funzione.
 * Venga evitato il camel case, noi abbiamo sempre usato i nomi tutti minuscoli con underscore.
 * Vengano messi spazi attorno agli operatori aritmetici.
-* Definizioni come `#define MAXN 100010` siano sostituite da `const int MAXN = 100010;`
-* I vettori siano dimensionati correttamente. Allocare vettori sovradimensionati è un trucco sporco e poco elegante. 
-* Il codice sia completo anche di `#include` e di `main`.
+* (Nel caso abbiate bisogno di costanti) Definizioni come `#define MAXN 100010` siano sostituite da `const int MAXN = 100010;`
+* (In caso dobbiate allocare vettori statici), questi siano dimensionati correttamente. Allocare vettori sovradimensionati è un trucco sporco e poco elegante. 
+* Gli `#include` e i `main` non vanno scritti. Implementate solo la funzione indicate nel testo.
 
 ### Preliminari
 

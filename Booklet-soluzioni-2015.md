@@ -37,15 +37,20 @@ Per chi capisce l'inglese, altre "ispirazioni" si possono trovare negli editoria
 
 #### Stile del codice
 
-Per rimanere coerenti con quanto fatto negli anni passati, è bene avere:
+Il codice deve essere tenuto in una sezione a parte rispetto alla descrizione.
 
-* Commenti e variabili in italiano
-* Graffe aperte sulla stessa riga
-* Non avere un blocco senza graffe che contiene un blocco con le graffe. Il contrario è consentito tuttavia.
-* Uno spazio dopo le keyword `if`, `for`, `while`, ...
-* Nessuno spazio prima delle parentesi dopo i nomi di funzione
-* Evitare il camel case, noi abbiamo sempre usato i nomi tutti minuscoli con underscore
-* Mettere spazi attorno agli operatori aritmetici
+Inoltre per uniformità e per rimanere coerenti con quanto fatto negli anni passati, è bene che:
+
+* Commenti e variabili siano in italiano.
+* Le parentesi graffe vengano aperte sulla stessa riga.
+* Non ci sia un blocco senza graffe che contiene un blocco con le graffe. Tuttavia, il contrario è consentito.
+* Le keyword `if`, `for`, `while`, ... siano seguite da uno spazio.
+* Non ci sia nessuno spazio prima delle parentesi dopo i nomi di funzione.
+* Venga evitato il camel case, noi abbiamo sempre usato i nomi tutti minuscoli con underscore.
+* Vengano messi spazi attorno agli operatori aritmetici.
+* Definizioni come `#define MAXN 100010` siano sostituite da `const int MAXN = 100010;`
+* I vettori siano dimensionati correttamente. Allocare vettori sovradimensionati è un trucco sporco e poco elegante. 
+* Il codice sia completo anche di `#include` e di `main`.
 
 ### Preliminari
 

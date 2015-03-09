@@ -37,7 +37,7 @@ Per chi capisce l'inglese, altre "ispirazioni" si possono trovare negli editoria
 
 #### Stile del codice
 
-Il codice deve essere tenuto in una sezione a parte rispetto alla descrizione.
+Il codice deve essere tenuto in una sezione a parte rispetto alla descrizione (si veda [*Come faccio a inserire una nuova sezione?*](#come-faccio-a-inserire-una-nuova-sezione)).
 
 Inoltre per uniformità e per rimanere coerenti con quanto fatto negli anni passati, è bene che:
 
@@ -116,6 +116,13 @@ Di nuovo, don't panic. Queste cose succedono e non dovete vergognarvene. Convien
 
 #### Come faccio a inserire il codice colorato?
 Come per le immagini, creare il codice colorato non è facilissimo. Gabriele ha scritto un beautyfier apposta per questo compito. Una volta che avete il codice definitivo della soluzione, aprite una issue apposta e Gabriele vi manda il codice da inserire in `soluzione.tex` per avere il codice colorato giusto.
+
+#### Come faccio a inserire una nuova sezione?
+Puoi creare una nuova sezione (per organizzare meglio la tua soluzione o per crearne una per il codice) in due passaggi: prima definisci un comando (per es. `\NlogNVeloce`) scrivendo una cosa simile a:
+
+`\createsection{\NlogNVeloce}{{\small{$\blacksquare$}} \normalsize Una soluzione $O(N \log N)$ efficiente}`
+
+E poi al momento giusto usi il comando (che crea una sezione), semplicemente scrivendo `\NlogNVeloce`.
 
 #### Non conosco il C++11, cosa posso fare?
 Se conosci il C++, il problema quasi non si pone. Scrivi il codice in C++ e ci mettiamo un attimo a renderlo più "C++undicioso".

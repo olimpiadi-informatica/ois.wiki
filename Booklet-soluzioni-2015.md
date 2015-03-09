@@ -43,7 +43,9 @@ Per rimanere coerenti con quanto fatto negli anni passati, è bene avere:
 * Graffe aperte sulla stessa riga
 * Non avere un blocco senza graffe che contiene un blocco con le graffe. Il contrario è consentito tuttavia.
 * Uno spazio dopo le keyword `if`, `for`, `while`, ...
-* Nessuno spazio prima delle parentesi dopo i nomi di funzione.
+* Nessuno spazio prima delle parentesi dopo i nomi di funzione
+* Evitare il camel case, noi abbiamo sempre usato i nomi tutti minuscoli con underscore
+* Mettere spazi attorno agli operatori aritmetici
 
 ### Preliminari
 
